@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: gcs_external  
+    database: fraud-detection-494608
+    schema: fraud_detection_staging
+    tables:
+      - name: raw_fraud_data_external  

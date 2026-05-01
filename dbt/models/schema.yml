@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: int_fraud_transactions_cleaned  
+    description: "Silver Layer: Cleaned and deduplicated transaction records from BigQuery staging."
+    columns:
+      - name: transaction_id
+        description: "Primary key for each transaction record."
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        description: "Identifier for the account (Masked for Security)."
+        # tests:
+          #  - not_null 
+      - name: amount
+        description: "The monetary value of the transaction."
+        tests:
+          - not_null
+      - name: transaction_at
+        description: "Event timestamp indicating when the transaction occurred."
+        tests:
+          - not_null
+
+  - name: fct_fraud_features  
+    description: "Gold Layer: Enriched feature table containing window-based metrics for fraud detection."
+    columns:
+      - name: transaction_id
+        tests:
+          - unique
+          - not_null
+      - name: device_usage_count_last_5
+        tests:
+          - not_null

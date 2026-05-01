@@ -1,0 +1,63 @@
+gcp-migration-user_accessKeys.csv
+gsdfasdfa.txt
+key.json
+# =====================================================================
+# 🚨 CREDENTIALS & SECRETS
+# =====================================================================
+.env
+.env.*
+*.csv                         
+*accessKeys*
+*credentials*.json
+*service_account*.json
+application_default_credentials.json
+
+# =====================================================================
+# 🗑️ JUNK FILES
+# =====================================================================
+gsdfasdfa.txt
+
+# =====================================================================
+# AIRFLOW LOGS
+# =====================================================================
+logs/
+airflow_logs/
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
+
+# =====================================================================
+# DBT
+# =====================================================================
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/dbt/
+dbt/.user.yml
+dbt/profiles.yml              
+
+# =====================================================================
+# TERRAFORM
+# =====================================================================
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfvars    
+
+# =====================================================================
+# PYTHON
+# =====================================================================
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# =====================================================================
+# OS & EDITOR
+# =====================================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
